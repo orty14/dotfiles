@@ -1,0 +1,36 @@
+window {
+    background-color: rgba(20, 20, 20, 0.85);
+    border-radius: 12px;
+}
+
+#input {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 16px;
+    margin: 8px;
+    padding: 8px;
+}
+
+#outer-box {
+    padding: 8px;
+}
+
+#entry {
+    border-radius: 8px;
+    padding: 6px;
+}
+
+#entry:selected {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+#text {
+    font-size: 15px;
+    color: #ffffff;
+}
+
+#img {
+    margin-right: 8px;
+}
